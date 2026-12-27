@@ -12,6 +12,8 @@ The C++ client for Rune. Each release on the [Releases](../../releases) page (ta
 | `rune-client-cpp-<version>-windows-x86_64.zip` | Windows x86_64 | MSVC 2022 (toolset 14.4x), C++23, static libraries for the dynamic `/MD` runtime |
 | `SHA256SUMS` | | checksums of both archives |
 
+0.1.15 has no Windows archive; the last one is 0.1.9, which cannot connect to Rune 0.6.0 or newer.
+
 CMake >= 3.24 is required.
 
 ### Install
